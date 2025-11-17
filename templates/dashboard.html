@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="dashboard">
+  <h1>Welcome, {{ user.name }}</h1>
+  <p>This is a demo dashboard. Replace with real components as needed.</p>
+
+  <div class="dashboard-cards">
+    <div class="feature-card">
+      <h3>Upload</h3>
+      <p>Upload data or images for processing (demo only).</p>
+    </div>
+    <div class="feature-card">
+      <h3>Results</h3>
+      <p>View processed results and historical data.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Settings</h3>
+      <p>Account settings and preferences.</p>
+    </div>
+  </div>
+</div>
+{% endblock %}

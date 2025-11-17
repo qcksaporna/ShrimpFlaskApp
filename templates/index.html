@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="hero-inner">
+    <h1 class="hero-title">About ShrimpSense</h1>
+    <p class="hero-sub">ShrimpSense is an innovative aquaculture technology company dedicated to revolutionizing shrimp farming through intelligent monitoring systems.</p>
+    <div class="hero-cta">
+      <a href="/products" class="btn-primary">Our Products</a>
+      <a href="/contact" class="btn-secondary">Contact Us</a>
+    </div>
+    <div class="ip-card">
+      <h2>You are calling me from</h2>
+      <p class="ip">{{ client_ip }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <h2>Features</h2>
+  <div class="features-grid">
+    <div class="feature-card">
+      <h3>Computer Vision</h3>
+      <p>Real-time monitoring of shrimp behavior and density.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Data Analytics</h3>
+      <p>Real-time metrics and historical trends for better decision-making.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Alerts & Recommendations</h3>
+      <p>Actionable insights to maximize yield and sustainability.</p>
+    </div>
+  </div>
+</section>
+{% endblock %}
